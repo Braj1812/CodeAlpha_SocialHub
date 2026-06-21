@@ -1,0 +1,41 @@
+body {
+  background: #f4f6f9;
+  font-family: Arial, sans-serif;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-card {
+  width: 420px;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  color: #0d6efd;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+    135deg,
+    #0d6efd,
+    #6610f2
+  );
+  color: white;
+}
+
+.hero-btn {
+  min-width: 140px;
+}
